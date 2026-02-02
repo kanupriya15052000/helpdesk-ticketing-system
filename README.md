@@ -33,5 +33,5 @@ A simple helpdesk system where users can create support tickets and admins can r
 
 ### 1) Clone repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/helpdesk-ticketing-system.git
+gh repo clone kanupriya15052000/helpdesk-ticketing-system
 cd helpdesk-ticketing-system
